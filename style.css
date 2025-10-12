@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;  
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+     font-family: "Mona Sans", sans-serif;
+}
+
+/* :root{
+  --ui-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif-font: "Source Serif 4", Georgia, "Times New Roman", serif;
+}
+html { font-family: var(--ui-font); }
+h1,h2,.lead { font-family: var(--serif-font); } */
+
+
+nav{
+    height: 13%;
+    width: 100%;
+    font-family: "Mona Sans", sans-serif;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 20px;
+}
+.logo img{
+    height: 7vh;
+    width: 6vw;
+    margin-left: 30px;
+}
+.links a{
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+    font-weight: bold;
+    
+}
+.links a img{
+    height: 30px;
+    width: 30px;
+}
+.account_login{
+    margin-left: auto;
+    margin-right: 20px;
+}
+.account_login a{
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-right: 20px;
+}
+
+.account_login button{
+    background-color: /*#EA4C89*/black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 35px;
+    cursor: pointer;
+}
+
+main{
+    display: flex;
+    height: 80%;
+     font-family: "Mona Sans", sans-serif;
+    /* padding: 40px; */
+    /* background-color: red; */
+    justify-content: space-evenly;
+    align-items: top;
+    /* gap: 70px; */
+}
+
+.left{
+    /* background-color: lightblue; */
+    width: 40%;
+    height: 100%;
+    text-align: left;
+    margin-top: 30px;
+    position: relative;
+}
+.right{
+    /* background-color: red; */
+    width: 45%;
+    height: 75%;
+    margin-bottom: 110px;
+    margin-right: 30px;
+    overflow: hidden;
+}
+.right video{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+    border: 1px solid black;
+}
+
+.left label{
+    text-decoration: none;
+    margin-left: 20px;
+    color: black;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+}
+.left .just_labels{
+    font-size: 15px;
+}
+
+.left label img{
+    height: 17px;
+    width: 17px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+label:hover{
+    cursor: pointer;
+    background-color: rgb(251, 248, 248);
+    border-radius: 60px;
+    
+}
+.left h1{
+    font-size: 50px;
+    font-family: "Mona Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    
+}
+.left p{
+    font-size: 20px;
+    margin-bottom: 40px;
+    margin-left:20px
+}
+
+
+.left input{
+    width: 100%;
+    height: 50px;
+    border-radius: 50px;
+    /* border: 1px solid grey; */
+    border: none;
+    background-color: rgb(245, 243, 243);;
+    margin-top: 20px;
+    padding-left: 20px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 30px;
+    /* position: relative; */
+}
+
+#search_bar {
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    left: 95%;
+    bottom: 39.5%;
+    cursor: pointer;
+}
+.left #popular{
+    margin-left: 2px;
+    font-size: 15px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin-bottom: 10px;
+
+}
+.left a{
+    text-decoration: none;
+    color: rgb(41, 41, 41);
+    padding: 10px;
+    margin-right: 5px;
+    border: 1px solid rgb(197, 197, 197);
+    border-radius: 50px;
+    font-size: 13px;
+}
+.left a:hover{
+    background-color: rgb(251, 248, 248);
+    cursor: pointer;
+}
