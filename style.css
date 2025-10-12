@@ -123,6 +123,7 @@ main{
 .left p{
     font-size: 15px; 
      margin-bottom: 11px;
+     margin-right: 16vw;
      letter-spacing:1px;
 }
 
@@ -131,6 +132,7 @@ main{
     margin-left: 20px;
     color: black;
     font-size: 20px;
+    padding: 10px; 
     font-family: Arial, Helvetica, sans-serif;
     
 }
@@ -148,10 +150,11 @@ main{
 label:hover{
     cursor: pointer;
     background-color: rgb(251, 248, 248);
-    border-radius: 60px;  
+    border-radius: 60px; 
+    
 }
 .left input{
-    width: 100%;
+    width: 90%;
     height: 50px;
     border-radius: 50px;
     border: none;
@@ -167,8 +170,8 @@ label:hover{
     height: 40px;
     width: 40px;
     position: absolute;
-    left: 90%;
-    bottom: 28%;
+    left: 81%;
+    bottom: 30%;
     cursor: pointer;
 }
 .left #popular{
@@ -230,12 +233,6 @@ label:hover{
 
 }
 
-.section2{
-    height: 100%;
-    width: 100%;
-    background-color: red;
-}
-
 .ribbon{
     height: 15%;
     width: 100%;
@@ -281,4 +278,57 @@ label:hover{
     padding: 10px 15px;
     border-radius: 35px;
     cursor: pointer;
+}
+
+.section2{
+   display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 boxes per row */
+    gap: 30px;
+    padding: 1vw 5vw;
+}
+
+.section2 .box{
+    position: relative;
+      width: 100%;
+      padding-top: 75%; /* to make them roughly square (height proportional) */
+      background-color: #f0f0f0;
+      overflow: hidden;
+      border-radius:10px;
+}
+
+.box >img,
+.box >video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.divider2{
+    height: 10%;
+    width:100%;
+    background-color: rgb(246, 245, 245);
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.divider2 img{
+    height: 40px;
+    width: 40px;
+    position: relative;
+   left: 40vw;
+   cursor: pointer;
+}
+.divider2 button{
+    border-radius:50px ;
+   margin-left:20px;
+    padding: 10px 20px;
+    background-color: rgb(89, 88, 88);
+    color: white;
+   font-weight: bold;
+   cursor: pointer;
+   border: none;
 }
